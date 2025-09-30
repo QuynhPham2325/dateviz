@@ -1,0 +1,20 @@
+
+{
+  "name": "Custom Date Picker",
+  "organization": "Demo",
+  "description": "Custom popup lịch với CSS",
+  "devMode": true,
+  "components": [
+    {
+      "id": "date_picker",
+      "name": "Date Picker Viz",
+      "description": "Flatpickr styled date picker",
+      "resource": {
+        "js": ["main.js"],
+        "css": ["styles.css"],
+        "html": "index.html"
+      },
+      "version": "1.0.0"
+    }
+  ]
+}

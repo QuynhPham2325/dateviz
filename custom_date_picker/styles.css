@@ -1,0 +1,22 @@
+
+#rangeInput {
+  width: 260px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+/* Tùy biến popup */
+.flatpickr-calendar {
+  background: #fef9f5;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.inRange {
+  background: #6C63FF;
+  color: #fff;
+}
