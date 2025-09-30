@@ -10,9 +10,9 @@
       "name": "Date Picker Viz",
       "description": "Flatpickr styled date picker",
       "resource": {
-        "js": ["main.js"],
-        "css": ["styles.css"],
-        "html": "index.html"
+        "js": ["custom_date_picker/main.js"],
+        "css": ["custom_date_picker/styles.css"],
+        "html": "custom_date_picker/index.html"
       },
       "version": "1.0.0"
     }
