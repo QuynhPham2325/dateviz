@@ -1,13 +1,16 @@
-
 {
   "name": "Custom Date Picker",
   "organization": "Demo",
   "description": "Custom popup lịch với CSS",
+  "logoUrl": "https://raw.githubusercontent.com/QuynhPham2325/dateviz/main/custom_date_picker/icon.png",
+  "supportUrl": "https://github.com/QuynhPham2325/dateviz/issues",
+  "privacyPolicyUrl": "https://github.com/QuynhPham2325/dateviz",
   "devMode": true,
   "components": [
     {
       "id": "date_picker",
       "name": "Date Picker Viz",
+      "iconUrl": "https://raw.githubusercontent.com/QuynhPham2325/dateviz/main/custom_date_picker/icon.png",
       "description": "Flatpickr styled date picker",
       "resource": {
         "js": ["custom_date_picker/main.js"],
